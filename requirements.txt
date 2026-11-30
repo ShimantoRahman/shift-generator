@@ -1,0 +1,7 @@
+numpy
+pandas
+scipy
+scikit-learn
+# for the example notebook
+matplotlib
+jupyter
